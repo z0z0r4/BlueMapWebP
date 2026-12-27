@@ -1,0 +1,4 @@
+{
+  "id": "bluemap-webp",
+  "entrypoint": "de.bluecolored.bluemap.addon.webp.BlueMapWebpAddon"
+}
